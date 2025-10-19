@@ -1,0 +1,14 @@
+[project]
+name = "python-rpc"
+version = "0.1.0"
+description = "Example Python RPC package"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [ { name = "Your Name" } ]
+
+[project.urls]
+homepage = "https://example.com"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
